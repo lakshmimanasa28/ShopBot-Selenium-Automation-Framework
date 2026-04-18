@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [ShopBot Saucedemo Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="com.shopbot.listeners.ExtentTestNGListener"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="Product and Cart Tests(failed)">
+    <classes>
+      <class name="com.shopbot.tests.CartTest">
+        <methods>
+          <include name="setup"/>
+          <include name="verifyAddOneProductToCart"/>
+          <include name="teardown"/>
+          <include name="verifyCartPersistsAfterNavigation"/>
+          <include name="verifyAddTwoProductsToCart"/>
+          <include name="verifyRemoveProductFromCart"/>
+        </methods>
+      </class> <!-- com.shopbot.tests.CartTest -->
+    </classes>
+  </test> <!-- Product and Cart Tests(failed) -->
+</suite> <!-- Failed suite [ShopBot Saucedemo Suite] -->
